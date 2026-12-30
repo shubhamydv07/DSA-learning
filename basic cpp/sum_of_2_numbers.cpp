@@ -10,6 +10,6 @@ int main(){
 
     cout << "Sum of a and b numbers are - "<< (a+b)<< endl;
 
-
+    return 0;
 
 }
